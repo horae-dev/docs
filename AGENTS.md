@@ -7,7 +7,7 @@ The rules of the core repository apply here: read [horae/AGENTS.md](https://gith
 ## Specific to this repository
 - Docs must match the code on `main` of horae-dev/horae. Say plainly what is planned and not shipped; Horae is pre-release.
 - Examples must be runnable (copy-paste). No real secrets, tokens, personal data or private hostnames.
-- The site loads nothing from a third party: fonts are self-hosted in `docs/assets/fonts/`, no analytics.
+- The site loads nothing from a third party: fonts are self-hosted in `docs/assets/fonts/`. The only outside request is the cookieless page-view beacon `docs/assets/hit.js` (to the author’s own server, rum.mornati.net); add no other analytics.
 - `reference/runtime.md`, `reference/schemas.md`, `reference/sdk.md` and `reference/cli.md` are generated from the core repository by `hooks/core.py`: edit them there.
 - The look is described in `DESIGN.md` ("The Hours Dial"); product context in `PRODUCT.md`.
 - `mkdocs build --strict` must pass.

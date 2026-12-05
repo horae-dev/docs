@@ -16,7 +16,7 @@ theme:
   favicon: assets/brand/horae-logo.svg
   icon:
     repo: fontawesome/brands/github
-  font: false # self-hosted in stylesheets/horae.css: the site loads nothing from a third party
+  font: false # self-hosted in stylesheets/horae.css: the site loads nothing from a third party (assets/hit.js only reports page views)
   palette:
     - media: "(prefers-color-scheme: light)"
       scheme: default
