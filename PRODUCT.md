@@ -44,7 +44,7 @@ English documentation; videos in English and French.
 - Docs match the code on `main` of horae-dev/horae; planned work is labelled as planned.
 - First-party plugins: gmail, imap, calendar, obsidian, livesync, github, ntfy, homeassistant, school-fr,
   mcp-brief; packs daily-brief and reminders.
-- No third-party requests from the site (self-hosted fonts, no analytics). No real secrets or personal data.
+- No third-party requests from the site (self-hosted fonts), except the cookieless page-view beacon `docs/assets/hit.js`, which reports to the author’s own server (rum.mornati.net). No real secrets or personal data.
 
 ## Brand Commitments
 
