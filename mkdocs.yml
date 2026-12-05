@@ -155,3 +155,7 @@ nav:
       - project/index.md
       - Roadmap: project/roadmap.md
       - Contributing: project/contributing.md
+
+# Page views, counted without cookies on the author's server (see assets/hit.js).
+extra_javascript:
+  - assets/hit.js
